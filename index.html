@@ -41,6 +41,7 @@
   .btn:active{transform:scale(.98)}
   .btn.wa{background:#25D366;color:#08351B;box-shadow:0 10px 24px -12px rgba(37,211,102,.9)}
   .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35);box-shadow:none}
+  .btn.tg{background:#229ED9;color:#fff;box-shadow:0 10px 24px -12px rgba(34,158,217,.9)}
   .btn svg{flex:0 0 auto}
 
   /* ---------- الهيدر ---------- */
@@ -142,6 +143,14 @@
   .price-card .btn{width:100%;max-width:340px}
   .price-card ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px;text-align:right;font-size:14px;color:#D5DFEC}
   .price-card ul li::before{content:"✓";color:var(--green2);font-weight:900;margin-inline-end:8px}
+
+  /* ---------- الشراء من تلجرام ---------- */
+  .tg-buy{padding-top:6px}
+  .tg-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 20px;text-align:center;box-shadow:0 24px 50px -44px rgba(11,18,32,.55)}
+  .tg-card h2{margin:6px 0 8px}
+  .tg-card .lead{margin:0 auto 18px;max-width:44ch}
+  .tg-card .btn{width:100%;max-width:340px}
+  .tg-card .tgh{font-size:13.5px;color:var(--muted);margin:12px 0 0;direction:ltr;letter-spacing:.2px}
 
   /* ---------- أسئلة ---------- */
   details{
@@ -354,6 +363,18 @@
       <li><span class="tick">✓</span><div><b>كل محل لوحده</b> — كود ترخيص لكل محل، وبيانات كل محل منفصلة تماماً عن التاني.</div></li>
       <li><span class="tick">✓</span><div><b>مفيش تعقيد</b> — لو عرفت تكتب فاتورة على ورق، هتعرف تشتغل عليه.</div></li>
     </ul>
+  </div>
+</section>
+
+<section class="tg-buy" id="buy">
+  <div class="wrap">
+    <div class="tg-card">
+      <span class="eyebrow">شراء الترخيص</span>
+      <h2>اشتري كود الترخيص من تلجرام</h2>
+      <p class="lead">اختار الباقة، ادفع، والكود يوصلك على طول على تلجرام — وتفعّل البرنامج في ثانية.</p>
+      <a class="btn tg" href="https://t.me/ZProstoreBot" target="_blank" rel="noopener">اشتري من تلجرام</a>
+      <p class="tgh">@ZProstoreBot</p>
+    </div>
   </div>
 </section>
 
